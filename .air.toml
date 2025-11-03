@@ -5,7 +5,7 @@ tmp_dir = "tmp"
 [build]
   args_bin = []
   bin = "./tmp/main"
-  cmd = "npm --prefix ./client run check && npm --prefix ./client run build && go build -o ./tmp/main ."
+  cmd = "bun run --cwd ./client check && bun run --cwd ./client build && go build -o ./tmp/main ."
   delay = 1000
   exclude_dir = ["client/node_modules", "client/build", "assets", "tmp", "vendor", "testdata"]
   exclude_file = []
